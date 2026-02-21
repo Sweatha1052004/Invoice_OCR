@@ -1,0 +1,76 @@
+{
+  "field_verification": {
+    "invoice_number": {
+      "confidence": 0.85,
+      "present": true,
+      "verified": true
+    },
+    "invoice_date": {
+      "confidence": 0.85,
+      "present": true,
+      "verified": true
+    },
+    "supplier_gst_number": {
+      "confidence": 0.85,
+      "present": true,
+      "verified": true
+    },
+    "bill_to_gst_number": {
+      "confidence": 0.0,
+      "present": false,
+      "verified": false
+    },
+    "po_number": {
+      "confidence": 0.0,
+      "present": false,
+      "verified": false
+    },
+    "shipping_address": {
+      "confidence": 0.0,
+      "present": false,
+      "verified": false
+    },
+    "seal_and_sign_present": {
+      "confidence": 0.8,
+      "present": true,
+      "verified": true
+    }
+  },
+  "line_items_verification": [],
+  "total_calculations_verification": {
+    "subtotal_check": {
+      "calculated_value": 0,
+      "extracted_value": 0.0,
+      "check_passed": true,
+      "verified": true
+    },
+    "discount_check": {
+      "calculated_value": 0.0,
+      "extracted_value": 0.0,
+      "check_passed": true,
+      "verified": true
+    },
+    "gst_check": {
+      "calculated_value": 0.0,
+      "extracted_value": 0.0,
+      "check_passed": true,
+      "verified": true
+    },
+    "final_total_check": {
+      "calculated_value": 0.0,
+      "extracted_value": 0.0,
+      "check_passed": true,
+      "verified": true
+    }
+  },
+  "summary": {
+    "all_fields_confident": false,
+    "all_line_items_verified": true,
+    "totals_verified": true,
+    "issues": [
+      "Missing field: bill_to_gst_number",
+      "Missing field: po_number",
+      "Missing field: shipping_address"
+    ]
+  }
+}

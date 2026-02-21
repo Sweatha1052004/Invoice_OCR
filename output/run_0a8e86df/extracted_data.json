@@ -1,0 +1,15 @@
+{
+  "invoice_number": "4646184",
+  "invoice_date": "2021-03-08",
+  "supplier_gst_number": "6969696969696969",
+  "bill_to_gst_number": null,
+  "po_number": null,
+  "shipping_address": null,
+  "seal_and_sign_present": true,
+  "no_items": 0,
+  "line_items": [],
+  "subtotal": null,
+  "discount": null,
+  "gst": null,
+  "final_total": null
+}

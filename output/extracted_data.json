@@ -1,0 +1,15 @@
+{
+  "invoice_number": "INV-2024-001",
+  "invoice_date": "2024-02-15",
+  "supplier_gst_number": "29AABCT1332L1ZV",
+  "bill_to_gst_number": "27AABCU9603R1ZM",
+  "po_number": "PO-7890",
+  "shipping_address": "123 Main St, Mumbai 400001",
+  "seal_and_sign_present": true,
+  "no_items": 0,
+  "line_items": [],
+  "subtotal": null,
+  "discount": null,
+  "gst": null,
+  "final_total": null
+}
